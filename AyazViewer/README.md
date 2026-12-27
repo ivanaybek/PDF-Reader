@@ -9,11 +9,7 @@ Tamamen çevrimdışı: internet izni, reklam, hesap ve takip yoktur.
 
 ## 📱 Telefona kurmak
 
-1. **[AyazViewer-debug.apk](AyazViewer-debug.apk)** dosyasını açın → sağ üstteki **⬇ (Download raw file)** ile indirin.
-2. Telefonda indirilen dosyaya dokunun. "Bilinmeyen uygulamaları yükle" izni sorulursa açın.
-3. Play Protect uyarısı çıkarsa **Ayrıntılar → Yine de yükle**.
-
-Yeni sürümleri eskisini kaldırmadan üzerine kurabilirsiniz. Android 8.0 ve üzeri gerekir.
+[Ayaz Viewer’ı Google Play’den yükleyin.](https://play.google.com/store/apps/details?id=com.turkmood.pdfreader) Android 8.0 ve üzeri gerekir.
 
 ## ✨ Neler yapabilir?
 
